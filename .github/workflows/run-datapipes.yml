@@ -1,0 +1,34 @@
+name: DataPipes Commercial Intelligence Suite Smoke Run
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * 1"
+
+jobs:
+  commercial-suite:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout commercial suite starter
+        uses: actions/checkout@v4
+
+      - name: Set up Apify CLI
+        uses: apify/setup-apify-cli-action@v1
+        with:
+          token: ${{ secrets.APIFY_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Preview 5-Actor suite plan and run B2B Domain Pre-Filter
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          pip install -r python/requirements.txt
+          python python/run_suite.py --dry-run
+          apify call datapipes/b2b-domain-dns-saas-intel \
+            --memory=256 \
+            --max-total-charge-usd=0.25 \
+            --input='{"domains":["stripe.com","linear.app","apify.com"],"checkHttpLiveness":true,"includeSecurityTxt":true,"includeRdap":true,"includeHtmlTech":false}'

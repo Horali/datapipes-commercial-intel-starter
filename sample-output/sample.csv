@@ -1,0 +1,6 @@
+actor,pricingUsdPer1k,sampleEntity,keySignal,clayAndN8nReady
+datapipes/b2b-domain-dns-saas-intel,1.25,stripe.com,live | Grade A | trust.stripe.com,true
+datapipes/ats-company-jobs-scraper,2.00,ashby:linear,Staff Fullstack | $220k-$260k | SOC 2,true
+datapipes/polymarket-kalshi-odds-scraper,1.50,pm-fed-cut-2027q1,devigYesProb=0.6275 | spread=197bps | ruleDiff=true,true
+datapipes/pdf-word-excel-text-extractor,1.50,arxiv-1706.03762.pdf,15 pages | 14 digital | ocrPageIndices=[8],true
+datapipes/welcome-to-the-jungle-arbeitsagentur-jobs,1.50,Mistral AI (Paris),wttj | full_time | EUR,true

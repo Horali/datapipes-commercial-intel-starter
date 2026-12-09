@@ -1,0 +1,76 @@
+{
+  "suite": "datapipes-commercial-intel",
+  "samples": [
+    {
+      "actor": "datapipes/b2b-domain-dns-saas-intel",
+      "pricingUsdPer1k": 1.25,
+      "row": {
+        "domain": "stripe.com",
+        "domainStatus": "live",
+        "emailProvider": "Google Workspace",
+        "spfLookupCount": 6,
+        "spfExceeds10Limit": false,
+        "spfPermErrorRisk": "none",
+        "deliverabilityGrade": "A",
+        "trustCenterUrl": "https://trust.stripe.com",
+        "statusPageUrl": "https://status.stripe.com"
+      }
+    },
+    {
+      "actor": "datapipes/ats-company-jobs-scraper",
+      "pricingUsdPer1k": 2.0,
+      "row": {
+        "companySlug": "linear",
+        "atsPlatform": "ashby",
+        "title": "Senior / Staff Fullstack Engineer",
+        "hiringCategory": "engineering",
+        "salaryMin": 220000,
+        "salaryMax": 260000,
+        "techStackTags": ["TypeScript", "GraphQL"],
+        "complianceTags": ["SOC 2"]
+      }
+    },
+    {
+      "actor": "datapipes/polymarket-kalshi-odds-scraper",
+      "pricingUsdPer1k": 1.5,
+      "row": {
+        "schemaVersion": "1.0.0",
+        "venue": "polymarket",
+        "marketId": "pm-fed-cut-2027q1",
+        "impliedYesProb": 0.6275,
+        "openInterestOrLiquidityUsd": 485000.0,
+        "crossVenueMatchId": "fed-cut-25bps-2027q1",
+        "crossVenueProbGapPct": 1.97
+      }
+    },
+    {
+      "actor": "datapipes/pdf-word-excel-text-extractor",
+      "pricingUsdPer1k": 1.5,
+      "row": {
+        "recordType": "document_summary",
+        "sourceUrl": "https://arxiv.org/pdf/1706.03762.pdf",
+        "fileType": "pdf",
+        "pageCount": 15,
+        "tableCount": 4,
+        "needsOcr": true,
+        "ocrRoutingAction": "partial_pages_ocr",
+        "ocrPageIndices": [8],
+        "estimatedVisionCostSavedPct": 93.3
+      }
+    },
+    {
+      "actor": "datapipes/welcome-to-the-jungle-arbeitsagentur-jobs",
+      "pricingUsdPer1k": 1.5,
+      "row": {
+        "source": "wttj",
+        "companyName": "Mistral AI",
+        "title": "Senior Backend Engineer",
+        "country": "FR",
+        "city": "Paris",
+        "remotePolicy": "hybrid",
+        "contractType": "full_time",
+        "salaryCurrency": "EUR"
+      }
+    }
+  ]
+}
